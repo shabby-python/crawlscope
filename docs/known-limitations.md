@@ -1,0 +1,132 @@
+# Known limitations
+
+Read this before assuming anything below "verified" wasn't actually
+verified — this doc is deliberately specific about what was and wasn't.
+
+## Docker never worked, in two different places, for two different reasons — so this project doesn't depend on it anymore
+
+`docker compose up` could not be executed while this project was built. The
+build sandbox's own `systeminfo` reported "a hypervisor has been detected"
+— meaning that environment ran inside a VM itself, and Docker Desktop's
+WSL2 backend needs nested virtualization that wasn't exposed to that guest.
+
+The user's own machine hit a *different* Docker Desktop failure when
+actually trying it: the backend crashed on every launch trying to start its
+"Inference Manager" service, failing with `listening on unix://...
+dockerInference: The file cannot be accessed by the system` — a stuck
+Unix-socket-style file under `%LOCALAPPDATA%\Docker\run\` that Windows
+wouldn't release even after deleting it and retrying (it just got
+re-created and re-locked on the next launch, most likely by antivirus/EDR
+software common on managed corporate laptops, though this wasn't
+conclusively isolated).
+
+**Given two independent Docker failures, the project's own architecture was
+changed instead of continuing to debug the platform**: Celery + Redis were
+dropped in favor of FastAPI `BackgroundTasks` for async work and an
+in-process APScheduler for the handful of periodic jobs (`app/scheduler.py`)
+— see `docs/implementation-plan.md`'s addendum for the reasoning. This
+means **CrawlScope no longer requires Docker at all**: `docker compose up`
+still works for local dev (now just 3 services — Postgres, backend,
+frontend, no Redis/worker/beat), but the primary supported path is
+[`docs/free-hosting-guide.md`](free-hosting-guide.md) — Vercel + Render +
+Neon, entirely without Docker.
+
+**What this means concretely**: the full `docker compose up --build` path —
+every service talking to every other service at once, migrations running
+against a real Postgres, the frontend actually calling the backend over
+HTTP — has still not been exercised end to end in this project's history,
+by either the build sandbox or the user's own machine. Neither has the free
+hosting path (Vercel/Render/Neon) — it's new, and unverified beyond being
+carefully written and cross-checked against each platform's documented
+free-tier behavior. **Run one of these two paths once yourself before
+relying on this in anger.**
+
+**What was still verified**, to close the gap as much as the environment
+allowed:
+
+- A local Python venv (installing real dependencies, not mocks) confirmed
+  every backend module imports cleanly, the FastAPI app registers all 53
+  routes, all background-task functions import without error, and all 20
+  SQLAlchemy models compile to valid PostgreSQL DDL
+  (`CreateTable(...).compile(dialect=postgresql.dialect())` succeeded for
+  every table). The FastAPI app's lifespan (which starts/stops the
+  in-process scheduler) was also exercised directly via `TestClient` and
+  confirmed to start its 3 scheduled jobs and shut down cleanly.
+- **69 backend unit tests pass** (`pytest tests/unit`) — parsers (all 5
+  formats), URL normalization, crawler classification, format detection,
+  robots.txt parsing, anomaly detection, CSV export safety. Two genuine bugs
+  were caught and fixed this way: a Googlebot-Smartphone regex that assumed
+  "Mobile" always appears after "Googlebot" in the UA string (it doesn't,
+  in the real UA), and an anomaly-detection zero-variance guard that
+  accidentally suppressed the most important case (a flat baseline followed
+  by a sudden spike/drop).
+- **Bot verification (FCrDNS) and sitemap fetching were tested live**, for
+  real, against the actual internet — this sandbox had outbound DNS/HTTP
+  even without Docker. `66.249.66.1` correctly verified as Googlebot,
+  `157.55.39.2` as Bingbot, a TEST-NET-3 IP claiming to be Googlebot
+  correctly failed verification, and `fetch_url()` + sitemap-index parsing
+  were run against `google.com`'s real sitemap index.
+- The frontend was fully built: `npm run build` succeeds (23 routes),
+  `tsc --noEmit` is clean, `eslint` is clean, all **19 Vitest tests pass**,
+  and the app was loaded in a real browser (via Node's production server,
+  no Docker needed) — confirmed correct rendering, Tailwind/theming, zero
+  console errors, and the auto-login network sequence (`GET /auth/me` →
+  `POST /auth/login`, both correctly attempted and correctly failing with
+  `ERR_CONNECTION_REFUSED` since no backend was running to answer them).
+- Backend: `ruff check` and `mypy --ignore-missing-imports` are both clean
+  across all 71 source files (zero errors, zero warnings).
+
+**What was not and could not be verified**: Alembic migrations running
+against a real database (the initial migration
+`alembic/versions/0001_initial_schema.py` builds the schema from SQLAlchemy
+metadata directly rather than being autogenerated by diffing against a live
+DB, precisely because no live DB was reachable — see that file's docstring),
+the integration test suite (`tests/integration/`, written but needs Postgres
+to run), the Playwright E2E golden-path test (written, needs the full stack),
+and — most importantly — the actual multi-service startup sequence itself.
+
+## No sign-up/sign-in screen
+
+Per an explicit request partway through this build, CrawlScope has no login
+UI: the frontend auto-registers and signs in a single fixed local account on
+first load. This is a deliberate scope change from the original spec's
+"user creates an account" requirement, made because this project is for
+personal/local use. See `docs/security-considerations.md` for what this
+means if you ever deploy it somewhere other than `localhost`, and
+`frontend/src/lib/auth-context.tsx` for the implementation. The backend's
+real multi-tenant auth model (JWT, organizations, tenant isolation) is
+completely intact underneath this — only the UI gate was removed.
+
+## Scope gaps vs. the full source spec
+
+The source spec is extremely large — full production SaaS platform scope.
+Within the time available, everything in the MVP acceptance-criteria list
+(see `docs/feature-checklist.md`) is implemented and real, but a few
+secondary items from the fuller spec were deliberately deprioritized:
+
+- **3 of 14 issue-detection rules** are not implemented (Googlebot
+  smartphone-specific decline, crawl-activity shift to low-value
+  directories, new-unknown-crawler-consuming-resources) — see
+  `docs/issue-rules-guide.md` for the 9 that are.
+- **Low-value file-type detection** and full **hostname-variant** waste
+  categories are not separately modeled in crawl-waste — see the "Not
+  currently modeled" section of `docs/crawl-waste-formula.md`.
+- **CI pipeline** (GitHub Actions) is not set up — the spec's "run linting/
+  type checking" commands are documented in the README and work locally,
+  but nothing runs them automatically on push.
+- **Per-project retention enforcement** (raw file / parsed event / export
+  retention days) has settings and a UI for them but no automated purge
+  sweep beyond exports and the DNS cache — see `docs/deployment-guide.md`.
+- **Production container builds** (multi-stage, no `--reload`/`next dev`)
+  were not created — the shipped Dockerfiles are dev-mode only.
+
+## Frontend/backend coupling choices worth knowing about
+
+- Dashboard charts are served by two parameterized endpoints
+  (`/dashboard/breakdown`, `/dashboard/timeseries`) rather than one endpoint
+  per named chart — see `docs/api-overview.md` for why.
+- The global filter UI on report pages exposes date range, crawler
+  category, and status group — a subset of the 15 filter dimensions the API
+  actually supports (all 15 are usable programmatically via `saved_filters`
+  or direct API calls; the UI just doesn't have a control for every one of
+  them yet).

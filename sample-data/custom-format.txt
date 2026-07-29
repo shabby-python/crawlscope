@@ -1,0 +1,300 @@
+203.0.113.3|1784505644|GET|/products/running-shoes/red-size-10?color=red&size=10|200|43998|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+203.0.113.4|1784505729|GET|/checkout/payment?sessionid=abc123def456|502|22236|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+66.249.74.179|1784506271|GET|/cart?page=2|200|23818|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+157.55.39.7|1784507487|GET|/?q=running+shoes|200|30647|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+203.0.113.1|1784508665|GET|/checkout?sessionid=abc123def456|200|20644|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.22|1784508688|GET|/|200|27149|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.40|1784508692|GET|/pricing?q=running+shoes|200|7755|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.22|1784509148|GET|/blog/best-running-shoes-2026|200|43466|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.43|1784509452|GET|/category/boots|200|22838|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.32|1784509960|GET|/cart|200|1273|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.9|1784510265|GET|/|200|20818|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.37|1784510483|GET|/products/discontinued-item|404|9480|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.12|1784510749|GET|/old-promo-2024|304|21236|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+157.55.39.18|1784510868|GET|/?utm_source=newsletter&utm_medium=email|200|4527|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+66.249.77.60|1784511130|GET|/blog/?q=running+shoes|200|10679|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+157.55.39.12|1784511195|GET|/?sort=price_asc|200|6967|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+203.0.113.28|1784511297|GET|/category/shoes/?q=running+shoes|200|20856|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+198.51.100.3|1784511377|GET|/shoes-old-url|301|30838|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.33|1784511834|GET|/category/shoes|200|31892|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.30|1784511881|GET|/blog/deleted-post?sort=price_asc|404|3679|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.53|1784512233|GET|/blog/deleted-post|404|30929|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.35|1784515952|GET|/old-category?q=running+shoes|404|43509|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+66.249.90.57|1784516797|GET|/products/sandals?q=running+shoes|200|14376|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+157.55.39.11|1784518022|GET|/products/sandals?utm_source=newsletter&utm_medium=email|200|15378|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.41|1784518195|GET|/category/shoes?sort=price_asc|200|4367|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.36|1784518720|GET|/category/shoes|200|31226|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.15|1784519264|GET|/shoes-old-url?sessionid=abc123def456|301|35496|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+157.55.39.19|1784521100|GET|/staging-test-page?page=2|200|2334|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+203.0.113.37|1784521383|GET|/?sort=price_asc|200|23070|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.38|1784521954|GET|/products/sandals|200|36416|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.34|1784522087|GET|/checkout|200|25566|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.57|1784522166|GET|/blog/best-running-shoes-2026|200|3158|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.1|1784522497|GET|/category/shoes?utm_source=newsletter&utm_medium=email|200|14206|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+198.51.100.14|1784522752|GET|/category/shoes?sort=price_asc|200|36482|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.47|1784523092|GET|/blog/deleted-post|404|28030|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.38|1784523297|GET|/about?page=2|200|33263|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+198.51.100.20|1784523606|GET|/account/login?color=red&size=10|200|25487|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.85.27|1784523877|GET|/|200|43586|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.56|1784524031|GET|/checkout|304|18652|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.15|1784524264|GET|/category/boots|200|15726|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.41|1784524283|GET|/blog/?utm_source=newsletter&utm_medium=email|200|18185|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.38|1784524857|GET|/internal/debug|200|23535|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.39|1784524891|GET|/products/sandals?page=2|304|8070|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+157.55.39.9|1784525000|GET|/checkout/payment?q=running+shoes|502|12333|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.18|1784525436|GET|/blog/|200|32957|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.77.60|1784525503|GET|/shoes-old-url?sort=price_asc|301|41047|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.22|1784525933|GET|/shoes-old-url?sort=price_asc|302|2125|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.32|1784526079|GET|/products/running-shoes/red-size-10|200|36653|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.29|1784526121|GET|/products/running-shoes/red-size-10|200|24648|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+198.51.100.43|1784526220|GET|/blog/|200|24344|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.21|1784526521|GET|/products/running-shoes/red-size-10?color=red&size=10|200|38721|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.57|1784526639|GET|/products/running-shoes/red-size-10|200|18452|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.59|1784527116|GET|/checkout?q=running+shoes|200|41367|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.28|1784527974|GET|/products/running-shoes?color=red&size=10|200|21755|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+203.0.113.9|1784529613|GET|/products/shoe?color=red&size=10|301|7176|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+198.51.100.20|1784531107|GET|/account/login|200|5227|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.16|1784532922|GET|/blog/how-to-choose-hiking-boots|304|1151|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+203.0.113.25|1784532969|GET|/cart|200|30514|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.1|1784533431|GET|/category/shoes/|200|24407|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.1|1784533488|GET|/?color=red&size=10|200|33698|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.51|1784534209|GET|/contact|200|5453|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.42|1784534537|GET|/blog/best-running-shoes-2026|200|19802|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.34|1784534652|GET|/products/hiking-boots|200|23476|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.5|1784535050|GET|/checkout?sort=price_asc|200|19613|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+198.51.100.58|1784535299|GET|/category/shoes/?page=2|200|17897|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.21|1784536487|GET|/old-shoes|302|21774|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.17|1784537483|GET|/shoes-old-url|301|23719|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+66.249.81.40|1784537835|GET|/about|200|18856|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.58|1784537979|GET|/products/running-shoes|200|29756|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.8|1784538067|GET|/about|200|42172|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.35|1784538276|GET|/products/sandals|200|22601|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+203.0.113.29|1784538823|GET|/contact?q=running+shoes|200|35721|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+198.51.100.4|1784539028|GET|/account/login|200|9675|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.13|1784539526|GET|/blog/?page=2|200|33509|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+203.0.113.6|1784540181|GET|/blog/best-running-shoes-2026|200|15595|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+66.249.77.246|1784540733|GET|/category/shoes/|200|41632|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+66.249.91.9|1784541026|GET|/products/discontinued-item?sessionid=abc123def456|404|32022|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.11|1784541226|GET|/old-category?q=running+shoes|404|40858|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+157.55.39.10|1784541472|GET|/about|200|42333|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.42|1784541575|GET|/category/shoes|200|16433|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.15|1784542531|GET|/checkout|200|1906|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.12|1784543026|GET|/category/shoes/|200|8792|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+157.55.39.15|1784543861|GET|/blog/how-to-choose-hiking-boots?q=running+shoes|200|31264|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.9|1784544757|GET|/old-promo-2024|200|8712|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.26|1784544943|GET|/products/hiking-boots?sessionid=abc123def456|304|3080|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+157.55.39.14|1784545609|GET|/blog/best-running-shoes-2026?sessionid=abc123def456|200|11358|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.18|1784545897|GET|/checkout/payment|502|1730|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.23|1784546718|GET|/products/discontinued-item|404|23121|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.52|1784546929|GET|/blog/deleted-post|404|8579|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.21|1784547420|GET|/blog/|200|33131|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.57|1784547774|GET|/category/shoes/|200|44858|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.22|1784548045|GET|/blog/how-to-choose-hiking-boots?sort=price_asc|200|31297|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.51|1784548281|GET|/staging-test-page|200|34168|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.64.195|1784548563|GET|/checkout?q=running+shoes|200|27194|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.11|1784548812|GET|/category/boots?utm_source=newsletter&utm_medium=email|200|28930|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.27|1784549439|GET|/category/shoes|200|24550|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.36|1784549946|GET|/|304|34137|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.27|1784549988|GET|/cart?sessionid=abc123def456|200|34185|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.37|1784550185|GET|/account/login|200|21024|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.52|1784550535|GET|/category/shoes|200|35047|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.30|1784550737|GET|/staging-test-page|200|10789|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+203.0.113.7|1784551075|GET|/account/login?utm_source=newsletter&utm_medium=email|200|1247|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+203.0.113.7|1784551805|GET|/blog/?page=2|200|21134|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+157.55.39.8|1784552418|GET|/category/boots?sort=price_asc|200|25158|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.25|1784553276|GET|/category/shoes|200|4820|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.12|1784554123|GET|/blog/?utm_source=newsletter&utm_medium=email|200|11478|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+66.249.92.151|1784554241|GET|/account/login?page=2|200|5621|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.22|1784554333|GET|/checkout/payment?color=red&size=10|502|26078|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+203.0.113.24|1784554479|GET|/products/running-shoes/blue-size-9|200|27722|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.30|1784554721|GET|/products/hiking-boots|200|12623|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.91.88|1784555503|GET|/api/search?sessionid=abc123def456|503|1408|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.45|1784555690|GET|/contact?page=2|200|12640|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.23|1784556307|GET|/pricing?q=running+shoes|200|8980|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+198.51.100.30|1784557877|GET|/cart|200|5703|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.14|1784557963|GET|/|200|8108|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.22|1784558024|GET|/blog/how-to-choose-hiking-boots?color=red&size=10|304|44277|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+66.249.77.60|1784558507|GET|/blog/best-running-shoes-2026?color=red&size=10|200|17274|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.3|1784558550|GET|/|200|9475|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.51|1784559350|GET|/shoes-old-url?utm_source=newsletter&utm_medium=email|302|3013|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.3|1784559414|GET|/category/boots?q=running+shoes|200|14356|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+203.0.113.36|1784559493|GET|/cart|304|16314|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+203.0.113.20|1784559707|GET|/api/search|503|5283|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.23|1784560077|GET|/category/shoes/|200|4527|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.5|1784561179|GET|/products/hiking-boots|200|5976|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.33|1784561418|GET|/contact|200|36052|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.20|1784562274|GET|/products/sandals|200|41906|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.11|1784562937|GET|/products/running-shoes/blue-size-9|200|31081|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+157.55.39.4|1784562938|GET|/account/login?utm_source=newsletter&utm_medium=email|200|34923|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.56|1784563113|GET|/blog/|200|27409|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.12|1784563603|GET|/blog/|200|15070|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.76.184|1784563692|GET|/blog/|200|9828|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.38|1784563738|GET|/category/boots?page=2|200|40077|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+203.0.113.3|1784564441|GET|/checkout?sessionid=abc123def456|200|33571|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.16|1784564515|GET|/category/boots|200|8092|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.16|1784564940|GET|/blog/how-to-choose-hiking-boots|200|5478|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.30|1784565043|GET|/products/running-shoes/blue-size-9|200|25806|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.22|1784565283|GET|/?sort=price_asc|200|44871|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+66.249.77.60|1784565381|GET|/category/boots?sort=price_asc|200|7767|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+157.55.39.11|1784566322|GET|/blog/how-to-choose-hiking-boots|200|32502|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+203.0.113.25|1784566558|GET|/category/shoes?utm_source=newsletter&utm_medium=email|200|21491|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+203.0.113.3|1784566771|GET|/account/login?utm_source=newsletter&utm_medium=email|200|36028|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.26|1784567097|GET|/blog/?sort=price_asc|200|21231|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+203.0.113.19|1784567247|GET|/blog/how-to-choose-hiking-boots|200|10074|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+203.0.113.6|1784567649|GET|/products/running-shoes?q=running+shoes|200|22744|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+198.51.100.58|1784568200|GET|/internal/debug|304|5317|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.35|1784568663|GET|/category/shoes/?sessionid=abc123def456|200|6347|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.77.60|1784569276|GET|/blog/|200|38963|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.5|1784569760|GET|/products/sandals|200|24193|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.3|1784570172|GET|/category/shoes/|200|39723|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+198.51.100.29|1784570202|GET|/products/running-shoes/red-size-10|200|35557|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.28|1784570860|GET|/blog/?sessionid=abc123def456|200|24874|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.43|1784571156|GET|/about|200|7062|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.1|1784571626|GET|/products/running-shoes/red-size-10|200|6348|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+203.0.113.10|1784571811|GET|/cart|200|34994|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.38|1784572029|GET|/category/shoes/|304|41162|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.26|1784572391|GET|/about|200|27067|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.81.63|1784573796|GET|/about|200|39867|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.14|1784573861|GET|/category/boots?utm_source=newsletter&utm_medium=email|200|28215|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+157.55.39.9|1784574567|GET|/category/shoes?utm_source=newsletter&utm_medium=email|200|2509|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+66.249.77.246|1784575545|GET|/products/hiking-boots?sessionid=abc123def456|200|32161|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.22|1784575686|GET|/old-promo-2024?color=red&size=10|200|8585|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+66.249.74.179|1784576301|GET|/pricing|200|21482|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.51|1784576687|GET|/category/shoes/|200|17162|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+66.249.65.24|1784576951|GET|/about?utm_source=newsletter&utm_medium=email|200|34640|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.8|1784577555|GET|/category/boots?sort=price_asc|200|25202|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+66.249.85.27|1784577570|GET|/products/running-shoes/red-size-10?utm_source=newsletter&utm_medium=email|200|4240|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.19|1784577718|GET|/old-promo-2024?utm_source=newsletter&utm_medium=email|200|39995|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.4|1784577780|GET|/cart|200|24245|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.70.174|1784577831|GET|/blog/best-running-shoes-2026|200|16408|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.57|1784578483|GET|/staging-test-page|200|15372|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+157.55.39.11|1784578627|GET|/pricing|200|37752|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+203.0.113.21|1784578885|GET|/internal/debug?color=red&size=10|200|39710|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.42|1784578963|GET|/category/shoes/|200|3114|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.38|1784579007|GET|/cart?color=red&size=10|200|43045|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+157.55.39.15|1784579155|GET|/blog/how-to-choose-hiking-boots?sessionid=abc123def456|304|9747|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.11|1784579648|GET|/checkout|200|9540|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.31|1784579697|GET|/shoes-old-url?page=2|302|21211|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.43|1784579706|GET|/products/running-shoes/red-size-10?color=red&size=10|200|13952|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.9|1784579803|GET|/internal/debug|200|16286|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.13|1784580259|GET|/blog/how-to-choose-hiking-boots|200|13849|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.53|1784580422|GET|/products/running-shoes/red-size-10|200|23257|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.69.98|1784580614|GET|/cart?sort=price_asc|200|31646|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.21|1784580923|GET|/blog/how-to-choose-hiking-boots|304|25083|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.40|1784580951|GET|/blog/|200|22448|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+66.249.81.40|1784581412|GET|/products/sandals?utm_source=newsletter&utm_medium=email|304|5282|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.27|1784581920|GET|/products/hiking-boots|200|40743|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+66.249.65.144|1784582116|GET|/category/shoes?sessionid=abc123def456|200|6418|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.12|1784582378|GET|/about?sessionid=abc123def456|200|31205|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+203.0.113.30|1784583372|GET|/products/hiking-boots?color=red&size=10|200|12745|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+66.249.85.27|1784584564|GET|/category/shoes/?q=running+shoes|200|32829|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.34|1784585087|GET|/products/running-shoes|200|27624|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.14|1784585659|GET|/pricing|200|32749|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.70.174|1784586835|GET|/products/running-shoes|200|11433|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.46|1784586884|GET|/internal/debug|200|6089|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.24|1784587445|GET|/category/shoes?color=red&size=10|200|6823|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.7|1784587553|GET|/account/login|200|1988|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+157.55.39.13|1784587592|GET|/products/hiking-boots|200|22143|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.24|1784587829|GET|/cart|200|19778|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.24|1784588022|GET|/products/running-shoes?q=running+shoes|200|23840|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.19|1784589650|GET|/?utm_source=newsletter&utm_medium=email|200|21319|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+198.51.100.18|1784590516|GET|/blog/best-running-shoes-2026?color=red&size=10|304|12460|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.12|1784590599|GET|/category/boots|200|19725|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.53|1784591016|GET|/products/sandals?utm_source=newsletter&utm_medium=email|200|30620|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.58|1784591473|GET|/cart|200|6441|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.20|1784591596|GET|/products/running-shoes|200|4325|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.59|1784592130|GET|/products/running-shoes/blue-size-9|200|37787|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.39|1784592174|GET|/products/sandals?utm_source=newsletter&utm_medium=email|200|21228|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+198.51.100.14|1784592684|GET|/products/sandals|304|1741|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.36|1784593056|GET|/products/hiking-boots|200|23889|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.33|1784593286|GET|/category/boots|200|35566|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+66.249.77.60|1784593732|GET|/old-category|404|10193|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.22|1784594180|GET|/old-promo-2024?utm_source=newsletter&utm_medium=email|200|18134|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+198.51.100.11|1784594510|GET|/category/shoes/?page=2|200|18885|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.22|1784594658|GET|/checkout/payment|503|10092|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.16|1784595325|GET|/category/shoes/|304|37300|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.81.208|1784596756|GET|/products/running-shoes/blue-size-9?sessionid=abc123def456|200|7478|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+66.249.71.7|1784597086|GET|/old-shoes|302|12219|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.46|1784597490|GET|/products/sandals|200|36165|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.78.36|1784597930|GET|/category/boots?sessionid=abc123def456|200|28306|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.52|1784598496|GET|/checkout/payment|500|15317|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+157.55.39.2|1784598891|GET|/products/running-shoes/blue-size-9|200|42401|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+203.0.113.37|1784598925|GET|/category/shoes?color=red&size=10|200|13856|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+203.0.113.24|1784599446|GET|/account/login?sessionid=abc123def456|200|31848|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.21|1784599633|GET|/products/running-shoes|200|26902|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.19|1784599906|GET|/account/login?page=2|200|12564|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+198.51.100.28|1784599921|GET|/about|200|10305|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.23|1784600936|GET|/category/shoes/|200|13321|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+66.249.65.144|1784601618|GET|/cart?sessionid=abc123def456|200|3473|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.39|1784601674|GET|/blog/best-running-shoes-2026|200|20531|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.36|1784601908|GET|/checkout|200|27348|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+157.55.39.14|1784602305|GET|/products/sandals?page=2|200|26282|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+157.55.39.7|1784602380|GET|/category/shoes?q=running+shoes|200|25327|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+157.55.39.15|1784603336|GET|/?q=running+shoes|200|20783|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.14|1784603400|GET|/products/running-shoes/blue-size-9|200|29224|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.17|1784603423|GET|/category/shoes|200|10704|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.36|1784603847|GET|/products/discontinued-item?sort=price_asc|404|37121|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+198.51.100.22|1784604122|GET|/products/running-shoes/red-size-10|200|21235|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.64.195|1784604141|GET|/contact|200|8022|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+157.55.39.13|1784604389|GET|/old-shoes?utm_source=newsletter&utm_medium=email|301|2236|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.35|1784604977|GET|/contact?sort=price_asc|200|12178|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.26|1784605136|GET|/category/boots?page=2|200|20095|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.59|1784605222|GET|/products/running-shoes?utm_source=newsletter&utm_medium=email|200|16786|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.52|1784605822|GET|/products/running-shoes/blue-size-9|304|4240|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.41|1784607730|GET|/category/shoes/|200|33083|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.17|1784608699|GET|/category/shoes/|200|9835|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+157.55.39.10|1784608820|GET|/old-category|404|2626|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+66.249.91.88|1784608949|GET|/shoes-old-url|302|8932|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.26|1784609963|GET|/old-shoes|302|34834|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.23|1784610057|GET|/account/login|200|13452|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.17|1784610497|GET|/products/running-shoes/blue-size-9|200|41946|Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)
+203.0.113.32|1784611470|GET|/category/shoes/?q=running+shoes|200|36623|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+203.0.113.37|1784611674|GET|/products/hiking-boots?sessionid=abc123def456|200|10926|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.6|1784612207|GET|/blog/how-to-choose-hiking-boots?utm_source=newsletter&utm_medium=email|200|4177|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+203.0.113.9|1784612323|GET|/checkout?sessionid=abc123def456|200|8757|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+203.0.113.19|1784612332|GET|/category/boots|200|12929|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+66.249.71.7|1784612430|GET|/products/shoe|301|41307|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+203.0.113.31|1784612497|GET|/products/running-shoes/red-size-10?sort=price_asc|200|44199|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.46|1784612796|GET|/category/shoes/?sort=price_asc|200|9669|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.3|1784613160|GET|/products/running-shoes|200|11455|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.5|1784613490|GET|/products/running-shoes/blue-size-9?sort=price_asc|200|13715|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+198.51.100.6|1784613723|GET|/pricing?color=red&size=10|200|24626|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.25|1784614040|GET|/blog/|200|20369|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.33|1784614361|GET|/category/shoes/?utm_source=newsletter&utm_medium=email|200|17722|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +https://www.anthropic.com/claude-bot)
+198.51.100.58|1784614370|GET|/products/hiking-boots|200|21397|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.26|1784615451|GET|/old-shoes|302|28183|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.40|1784615619|GET|/old-category|404|35465|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.1|1784615686|GET|/blog/how-to-choose-hiking-boots|200|36797|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.10|1784616103|GET|/old-shoes?sessionid=abc123def456|302|8286|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.50|1784616110|GET|/cart?page=2|200|43173|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.27|1784616124|GET|/products/running-shoes/blue-size-9|200|32450|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.58|1784617665|GET|/old-promo-2024?sessionid=abc123def456|304|19494|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.2|1784618229|GET|/products/running-shoes/red-size-10|200|10939|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.28|1784618431|GET|/products/hiking-boots|200|40424|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+66.249.65.144|1784619613|GET|/cart?page=2|200|21626|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.7|1784620178|GET|/pricing|200|6500|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.47|1784620390|GET|/products/running-shoes/blue-size-9|200|17956|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.39|1784620866|GET|/products/hiking-boots|200|15853|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.35|1784621863|GET|/blog/|200|18820|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.36|1784622124|GET|/products/running-shoes/blue-size-9|200|33373|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.38|1784622205|GET|/?sessionid=abc123def456|200|33844|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+66.249.71.7|1784623295|GET|/checkout|200|4062|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+66.249.85.27|1784623530|GET|/contact|200|25963|Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+157.55.39.6|1784623825|GET|/products/running-shoes/red-size-10?utm_source=newsletter&utm_medium=email|200|6437|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+198.51.100.25|1784623925|GET|/category/boots|200|20813|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.6|1784624014|GET|/pricing?page=2|200|25518|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+198.51.100.29|1784624680|GET|/category/shoes/?q=running+shoes|200|9732|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.52|1784625687|GET|/about|200|21422|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.9|1784626088|GET|/products/shoe|302|40482|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+198.51.100.54|1784626244|GET|/old-category|404|30930|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.10|1784626847|GET|/blog/deleted-post?sort=price_asc|404|36360|Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+66.249.92.151|1784627103|GET|/old-shoes?page=2|302|31580|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.7|1784627634|GET|/category/shoes/|200|4464|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+203.0.113.5|1784628173|GET|/about?q=running+shoes|200|34406|Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.1.1 Safari/605.1.15 (Applebot/0.1)
+198.51.100.47|1784628368|GET|/blog/best-running-shoes-2026|200|44067|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+203.0.113.4|1784630191|GET|/checkout?sessionid=abc123def456|200|39907|Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)
+157.55.39.16|1784630316|GET|/checkout|200|16837|Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)
+66.249.65.24|1784630633|GET|/category/boots?q=running+shoes|200|29382|Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+198.51.100.6|1784630937|GET|/category/boots|200|38180|Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+198.51.100.52|1784631199|GET|/products/running-shoes/blue-size-9|200|5286|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1
+198.51.100.55|1784631676|GET|/products/running-shoes/blue-size-9|200|9971|Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile Safari/604.1

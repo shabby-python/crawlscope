@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account/
+Disallow: /internal/
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://www.example-shop.test/sitemap.xml

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example-shop.test/</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/about</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/account/login</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/blog/best-running-shoes-2026</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/blog/how-to-choose-hiking-boots</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/cart</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/category/boots</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/category/shoes</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/category/shoes/</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/checkout</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/contact</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/pricing</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/products/hiking-boots</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/products/running-shoes</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/products/running-shoes/blue-size-9</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/products/running-shoes/red-size-10</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/products/sandals</loc><lastmod>2026-07-15</lastmod></url>
+  <url><loc>https://www.example-shop.test/products/running-shoes/green-size-11</loc><lastmod>2026-07-15</lastmod></url>
+</urlset>
