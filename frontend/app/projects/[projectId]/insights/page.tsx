@@ -128,7 +128,7 @@ export default function InsightsPage() {
       <ProjectTabs projectId={projectId} />
       <h1 className="mb-1 text-lg font-semibold">AI &amp; SEO insights</h1>
       <p className="mb-4 text-sm text-muted-foreground">
-        A narrative read of who is crawling your site, what they're finding, and what to do about it.
+        A narrative read of who is crawling your site, what they&apos;re finding, and what to do about it.
       </p>
       <FilterBar filters={filters} onChange={setFilters} />
 
