@@ -28,7 +28,7 @@ class Settings(BaseSettings):
 
     MAX_UPLOAD_BYTES: int = 2 * 1024 * 1024 * 1024  # 2 GB
     MAX_DECOMPRESSED_BYTES: int = 8 * 1024 * 1024 * 1024  # gzip-bomb cap
-    PARSE_CHUNK_SIZE: int = 50_000
+    PARSE_CHUNK_SIZE: int = 5_000  # small batches keep memory low on 512 MB hosts
 
     DNS_LOOKUP_TIMEOUT_SECONDS: float = 3.0
     DNS_LOOKUP_RETRIES: int = 2

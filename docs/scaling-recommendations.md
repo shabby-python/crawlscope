@@ -34,7 +34,7 @@ breaking schema change, not worth taking on before it's needed).
 ## 3. Parsing throughput
 
 The background parsing task already streams (never loads a full file into
-memory) and batches inserts at `PARSE_CHUNK_SIZE` (50,000 rows). To go
+memory) and batches inserts at `PARSE_CHUNK_SIZE` (5,000 rows). To go
 faster, the single biggest remaining lever is replacing
 `db.bulk_save_objects` with PostgreSQL's `COPY` protocol (via `psycopg`'s
 `copy()` API) for the raw insert — deferred here because `bulk_save_objects`

@@ -28,7 +28,7 @@
    - The **real pass**: streams lines in batches of `PARSE_CHUNK_SIZE`
      (50,000), parsing each with the confirmed format's `LogParser`,
      classifying the crawler, normalizing the URL, and batch-inserting
-     `LogEvent` rows (`db.bulk_save_objects`) — never one `INSERT` per row.
+     `LogEvent` rows (one Core `INSERT` per batch) — never one `INSERT` per row.
      `processed_lines`/`valid_rows`/`rejected_rows`/`lines_per_second` are
      committed to the `parsing_jobs` row after every chunk, which is what the
      UI polls (`GET /upload-files/{id}/progress`, every 1.5s while active).

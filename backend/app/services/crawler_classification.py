@@ -19,7 +19,7 @@ class CrawlerDef:
     compiled_patterns: list[re.Pattern]
 
 
-@dataclass
+@dataclass(frozen=True)
 class ClassificationResult:
     crawler_name: str | None
     crawler_family: str | None
@@ -50,6 +50,9 @@ def load_definitions() -> list[CrawlerDef]:
     return defs
 
 
+# Log files repeat the same handful of user agents across millions of lines,
+# so memoizing turns ~30 regex scans per line into a dict lookup.
+@lru_cache(maxsize=16384)
 def classify(user_agent: str | None) -> ClassificationResult:
     if not user_agent:
         return ClassificationResult(None, None, None, None, False, False)

@@ -3,6 +3,8 @@ import time
 import uuid
 from datetime import UTC, datetime
 
+from sqlalchemy import insert
+
 from app.config import get_settings
 from app.database import SessionLocal
 from app.models.core import Project, ProjectSettings
@@ -46,33 +48,33 @@ def _sanitize(value: str | None, field: str) -> str | None:
     return cleaned[:max_len] if max_len else cleaned
 
 
-def _flush_batch(db, batch: list[LogEvent], sample_errors: list[dict]) -> int:
-    """Bulk-inserts a batch; on failure, falls back to inserting one row at a
-    time so a single bad row (sanitization is best-effort, not a guarantee —
-    there's always some encoding edge case a defensive clamp doesn't cover)
-    can be isolated as rejected instead of losing the whole batch's worth of
-    otherwise-valid rows. Returns how many rows in the batch failed to persist.
+def _flush_batch(db, batch: list[dict], sample_errors: list[dict]) -> int:
+    """Bulk-inserts a batch of row dicts with a single Core INSERT (much faster
+    and lighter on memory than building ORM objects); on failure, retries one
+    row at a time inside savepoints so a single bad row (sanitization is
+    best-effort) is isolated as rejected without losing the rest of the batch.
+    Returns how many rows in the batch failed to persist.
     """
     if not batch:
         return 0
     try:
-        db.bulk_save_objects(batch)
+        db.execute(insert(LogEvent), batch)
         db.commit()
         return 0
     except Exception as exc:  # noqa: BLE001
         db.rollback()
         logger.warning("Batch insert failed (%s), retrying %d rows individually", exc, len(batch))
         failed = 0
-        for obj in batch:
+        for row in batch:
             try:
-                db.add(obj)
-                db.flush()
+                with db.begin_nested():
+                    db.execute(insert(LogEvent), [row])
             except Exception as row_exc:  # noqa: BLE001
-                db.rollback()
                 failed += 1
                 if len(sample_errors) < MAX_SAMPLE_ERRORS:
+                    raw = row.get("raw_log_line") or ""
                     sample_errors.append(
-                        {"line_number": -1, "reason": f"Rejected at insert time: {row_exc}", "raw": obj.raw_log_line[:500] if obj.raw_log_line else ""}
+                        {"line_number": -1, "reason": f"Rejected at insert time: {row_exc}", "raw": raw[:500]}
                     )
         db.commit()
         return failed
@@ -144,7 +146,7 @@ def parse_upload_file(upload_file_id: str) -> dict:
         valid = 0
         rejected = 0
         sample_errors: list[dict] = []
-        batch: list[LogEvent] = []
+        batch: list[dict] = []
         chunk_size = settings.PARSE_CHUNK_SIZE
         start_time = time.monotonic()
 
@@ -181,7 +183,7 @@ def parse_upload_file(upload_file_id: str) -> dict:
                         bot_status = "pending"
 
                     batch.append(
-                        LogEvent(
+                        dict(
                             organization_id=project.organization_id,
                             project_id=project.id,
                             upload_id=upload_file.upload_id,

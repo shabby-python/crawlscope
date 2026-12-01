@@ -21,8 +21,44 @@ settings = get_settings()
 limiter = Limiter(key_func=get_remote_address, default_limits=[settings.RATE_LIMIT_DEFAULT])
 
 
+def _fail_orphaned_parsing_jobs() -> None:
+    """Parsing runs in-process (BackgroundTasks), so any job still marked
+    waiting/processing when the server boots was killed by a restart, idle
+    spin-down or out-of-memory kill and will never finish. Mark it failed so
+    the UI shows an error instead of spinning forever."""
+    from sqlalchemy import select, update
+
+    from app.database import SessionLocal
+    from app.models.uploads import ParsingJob, UploadFile
+
+    message = (
+        "Processing was interrupted because the server restarted (idle spin-down or "
+        "out of memory). Please upload the file again."
+    )
+    active = ("waiting", "processing")
+    try:
+        with SessionLocal() as db:
+            # Only files that have a parsing job — an UploadFile can also be
+            # "waiting" for the user to confirm its format, which is fine.
+            orphaned_files = select(ParsingJob.upload_file_id).where(ParsingJob.status.in_(active))
+            db.execute(
+                update(UploadFile).where(UploadFile.id.in_(orphaned_files)).values(status="failed")
+            )
+            result = db.execute(
+                update(ParsingJob)
+                .where(ParsingJob.status.in_(active))
+                .values(status="failed", error_message=message)
+            )
+            db.commit()
+            if result.rowcount:
+                logging.getLogger(__name__).warning("Marked %d orphaned parsing job(s) as failed", result.rowcount)
+    except Exception:  # noqa: BLE001 - never block startup on this cleanup
+        logging.getLogger(__name__).exception("Could not clean up orphaned parsing jobs")
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
+    _fail_orphaned_parsing_jobs()
     start_scheduler()
     yield
     stop_scheduler()
