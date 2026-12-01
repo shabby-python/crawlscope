@@ -1,3 +1,4 @@
+import contextlib
 import hashlib
 import uuid
 from pathlib import Path
@@ -63,6 +64,7 @@ async def upload_file_endpoint(
     upload_id: uuid.UUID,
     user: CurrentUser,
     db: DbSession,
+    background_tasks: BackgroundTasks,
     file: FastAPIUploadFile = File(...),  # noqa: B008 - required FastAPI pattern for file uploads
 ) -> UploadFile:
     upload = db.get(Upload, upload_id)
@@ -116,6 +118,13 @@ async def upload_file_endpoint(
             UploadFile.project_id == upload.project_id, UploadFile.sha256_checksum == checksum
         )
     ).scalar_one_or_none()
+
+    # A failed or cancelled copy doesn't count: replace it (and any partial
+    # data it left behind) so the user can simply upload the file again.
+    if existing is not None and existing.status in ("failed", "cancelled"):
+        _remove_upload_file(db, existing)
+        background_tasks.add_task(_refresh_project_after_delete, str(upload.project_id))
+        existing = None
 
     if existing is not None:
         storage.delete(tmp_key)
@@ -260,6 +269,25 @@ def _refresh_project_after_delete(project_id: str) -> None:
     detect_issues_for_project(project_id)
 
 
+def _remove_upload_file(db, uf: UploadFile) -> None:
+    """Deletes an UploadFile with its ParsingJob, its LogEvents and its stored file."""
+    # Events parsed before migration 0002 have no upload_file_id; they can be
+    # attributed to this file only when it is the sole file in its batch.
+    siblings = db.execute(
+        select(UploadFile.id).where(UploadFile.upload_id == uf.upload_id, UploadFile.id != uf.id)
+    ).first()
+    if siblings is None:
+        db.execute(
+            delete(LogEvent).where(LogEvent.upload_id == uf.upload_id, LogEvent.upload_file_id.is_(None))
+        )
+    storage_key = uf.storage_key
+    db.delete(uf)  # cascades to its ParsingJob and its LogEvents
+    db.commit()
+    # The stored file may already be gone (e.g. the ephemeral disk was wiped).
+    with contextlib.suppress(Exception):
+        get_storage().delete(storage_key)
+
+
 @router.delete("/upload-files/{upload_file_id}", status_code=204)
 def delete_upload_file(
     upload_file_id: uuid.UUID, user: CurrentUser, db: DbSession, background_tasks: BackgroundTasks
@@ -274,24 +302,8 @@ def delete_upload_file(
     if job is not None and job.status in ("waiting", "processing"):
         raise AppError("FILE_IN_PROGRESS", "Cancel processing before removing this file.", 409)
 
-    # Events parsed before migration 0002 have no upload_file_id; they can be
-    # attributed to this file only when it is the sole file in its batch.
-    siblings = db.execute(
-        select(UploadFile.id).where(UploadFile.upload_id == uf.upload_id, UploadFile.id != uf.id)
-    ).first()
-    if siblings is None:
-        db.execute(
-            delete(LogEvent).where(LogEvent.upload_id == uf.upload_id, LogEvent.upload_file_id.is_(None))
-        )
-
-    storage_key, project_id = uf.storage_key, str(uf.project_id)
-    db.delete(uf)  # cascades to its ParsingJob and its LogEvents
-    db.commit()
-
-    try:
-        get_storage().delete(storage_key)
-    except Exception:  # noqa: BLE001 - file may already be gone (e.g. ephemeral disk wiped)
-        pass
+    project_id = str(uf.project_id)
+    _remove_upload_file(db, uf)
     background_tasks.add_task(_refresh_project_after_delete, project_id)
 
 

@@ -206,9 +206,12 @@ export default function UploadPage() {
   const [uploading, setUploading] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  const { data: uploadFiles } = useQuery({
+  const { data: uploadFiles, isError: filesError, refetch: refetchFiles } = useQuery({
     queryKey: ["upload-files", projectId],
     queryFn: () => apiFetch<UploadFileSummary[]>(`/projects/${projectId}/upload-files`),
+    // The free-tier backend can be mid-restart; keep trying quietly.
+    retry: 5,
+    retryDelay: (attempt) => Math.min(2000 * 2 ** attempt, 15000),
   });
 
   const ensureUpload = useCallback(async () => {
@@ -283,6 +286,14 @@ export default function UploadPage() {
       </div>
 
       <div className="mt-6 space-y-3">
+        {filesError && (
+          <p role="alert" className="text-sm text-destructive">
+            Could not load your uploaded files — the server may be waking up.{" "}
+            <button type="button" className="underline" onClick={() => refetchFiles()}>
+              Try again
+            </button>
+          </p>
+        )}
         {uploadFiles?.length === 0 && <p className="text-sm text-muted-foreground">No files uploaded yet.</p>}
         {uploadFiles?.map((f) => (
           <FileRow key={f.id} file={f} projectId={projectId} />
