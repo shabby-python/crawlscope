@@ -1,0 +1,267 @@
+# Crawler/bot definitions used by app.services.crawler_classification.
+# Order matters: first matching pattern wins. `allowed_reverse_dns_suffixes`
+# drives forward-confirmed reverse DNS verification (see bot_verification.py) —
+# only families with verification_supported: true are ever looked up.
+- name: Googlebot Smartphone
+  family: Googlebot
+  category: search_engine
+  device_type: smartphone
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".googlebot.com", ".google.com"]
+  user_agent_patterns: ["(?=.*Googlebot)(?=.*Mobile)", "(?=.*Googlebot)(?=.*Android)"]
+
+- name: Googlebot Desktop
+  family: Googlebot
+  category: search_engine
+  device_type: desktop
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".googlebot.com", ".google.com"]
+  user_agent_patterns: ["Googlebot/2\\.1;", "Googlebot \\("]
+
+- name: Googlebot Image
+  family: Googlebot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".googlebot.com", ".google.com"]
+  user_agent_patterns: ["Googlebot-Image"]
+
+- name: Googlebot Video
+  family: Googlebot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".googlebot.com", ".google.com"]
+  user_agent_patterns: ["Googlebot-Video"]
+
+- name: GoogleOther
+  family: Googlebot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".googlebot.com", ".google.com"]
+  user_agent_patterns: ["GoogleOther"]
+
+- name: AdsBot-Google
+  family: Googlebot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".googlebot.com", ".google.com"]
+  user_agent_patterns: ["AdsBot-Google"]
+
+- name: Storebot-Google
+  family: Googlebot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".googlebot.com", ".google.com"]
+  user_agent_patterns: ["Storebot-Google"]
+
+- name: Google-InspectionTool
+  family: Googlebot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".googlebot.com", ".google.com"]
+  user_agent_patterns: ["Google-InspectionTool"]
+
+- name: Bingbot
+  family: Bingbot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".search.msn.com"]
+  user_agent_patterns: ["bingbot"]
+
+- name: BingPreview
+  family: Bingbot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".search.msn.com"]
+  user_agent_patterns: ["BingPreview"]
+
+- name: Applebot
+  family: Applebot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".applebot.apple.com"]
+  user_agent_patterns: ["Applebot"]
+
+- name: YandexBot
+  family: YandexBot
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".yandex.com", ".yandex.ru", ".yandex.net"]
+  user_agent_patterns: ["YandexBot"]
+
+- name: Baiduspider
+  family: Baiduspider
+  category: search_engine
+  device_type: null
+  verification_supported: true
+  allowed_reverse_dns_suffixes: [".baidu.com", ".baidu.jp"]
+  user_agent_patterns: ["Baiduspider"]
+
+- name: DuckDuckBot
+  family: DuckDuckBot
+  category: search_engine
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["DuckDuckBot"]
+
+- name: GPTBot
+  family: OpenAI
+  category: ai_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["GPTBot"]
+
+- name: ChatGPT-User
+  family: OpenAI
+  category: ai_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["ChatGPT-User"]
+
+- name: OAI-SearchBot
+  family: OpenAI
+  category: ai_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["OAI-SearchBot"]
+
+- name: ClaudeBot
+  family: Anthropic
+  category: ai_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["ClaudeBot", "anthropic-ai"]
+
+- name: PerplexityBot
+  family: Perplexity
+  category: ai_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["PerplexityBot"]
+
+- name: CommonCrawl
+  family: CommonCrawl
+  category: ai_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["CCBot"]
+
+- name: AhrefsBot
+  family: AhrefsBot
+  category: seo_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["AhrefsBot"]
+
+- name: SemrushBot
+  family: SemrushBot
+  category: seo_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["SemrushBot"]
+
+- name: MJ12bot
+  family: MJ12bot
+  category: seo_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["MJ12bot"]
+
+- name: DotBot
+  family: DotBot
+  category: seo_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["DotBot"]
+
+- name: Screaming Frog
+  family: Screaming Frog
+  category: seo_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["Screaming Frog SEO Spider"]
+
+- name: Sitebulb
+  family: Sitebulb
+  category: seo_crawler
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["Sitebulb"]
+
+- name: Facebook Preview
+  family: Social
+  category: social_preview
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["facebookexternalhit", "Facebot"]
+
+- name: Twitterbot
+  family: Social
+  category: social_preview
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["Twitterbot"]
+
+- name: LinkedInBot
+  family: Social
+  category: social_preview
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["LinkedInBot"]
+
+- name: Slackbot
+  family: Social
+  category: social_preview
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["Slackbot"]
+
+- name: UptimeRobot
+  family: Monitoring
+  category: monitoring_bot
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["UptimeRobot"]
+
+- name: Pingdom
+  family: Monitoring
+  category: monitoring_bot
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["Pingdom"]
+
+- name: Unknown Bot
+  family: Unknown
+  category: unknown_bot
+  device_type: null
+  verification_supported: false
+  allowed_reverse_dns_suffixes: []
+  user_agent_patterns: ["bot", "crawl", "spider", "slurp", "Wget", "curl/", "python-requests", "scrapy", "archive\\.org_bot"]
