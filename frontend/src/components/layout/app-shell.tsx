@@ -18,7 +18,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <div className="min-h-screen bg-muted/20">
       <header className="flex items-center justify-between border-b border-border bg-background px-6 py-3">
-        <Link href="/organizations" className="text-sm font-semibold hover:opacity-80">
+        <Link href="/" className="text-sm font-semibold hover:opacity-80">
           CrawlScope
         </Link>
       </header>

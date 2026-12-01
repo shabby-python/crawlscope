@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect } from "react";
+import { setLastProjectId } from "@/lib/last-project";
 
 const TABS = [
   { href: "upload", label: "Upload" },
@@ -26,6 +28,9 @@ const TABS = [
 
 export function ProjectTabs({ projectId }: { projectId: string }) {
   const pathname = usePathname();
+  useEffect(() => {
+    setLastProjectId(projectId);
+  }, [projectId]);
   return (
     <nav className="mb-6 flex gap-1 overflow-x-auto border-b border-border pb-px text-sm">
       {TABS.map((t) => {
