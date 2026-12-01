@@ -22,6 +22,9 @@ logger = logging.getLogger(__name__)
 settings = get_settings()
 
 MAX_SAMPLE_ERRORS = 50
+# If this many leading lines are all rejected, the confirmed format is wrong:
+# stop instead of grinding through the whole file.
+WRONG_FORMAT_PROBE_LINES = 1000
 
 # Bounded VARCHAR columns on LogEvent populated from raw/untrusted parser
 # output (not from our own classification/normalization code, which only ever
@@ -162,6 +165,13 @@ def parse_upload_file(upload_file_id: str) -> dict:
                 parsed = parser.parse_line(line, line_number)
                 processed += 1
 
+                # A row without a timestamp can never be stored (NOT NULL), so
+                # reject it here instead of failing the whole batch insert —
+                # that happens when the wrong format is confirmed (e.g. an
+                # Apache log parsed as CSV).
+                if not isinstance(parsed, ParseError) and parsed.timestamp_utc is None:
+                    parsed = ParseError(line_number, "Missing or unreadable timestamp", line)
+
                 if isinstance(parsed, ParseError):
                     rejected += 1
                     if len(sample_errors) < MAX_SAMPLE_ERRORS:
@@ -187,6 +197,7 @@ def parse_upload_file(upload_file_id: str) -> dict:
                             organization_id=project.organization_id,
                             project_id=project.id,
                             upload_id=upload_file.upload_id,
+                            upload_file_id=upload_file.id,
                             timestamp_utc=parsed.timestamp_utc,
                             timestamp_original=_sanitize(parsed.timestamp_original, "timestamp_original"),
                             timezone_original=_sanitize(parsed.timezone_original, "timezone_original"),
@@ -218,6 +229,24 @@ def parse_upload_file(upload_file_id: str) -> dict:
                         )
                     )
                     valid += 1
+
+                if processed == WRONG_FORMAT_PROBE_LINES and rejected == processed:
+                    hint = ""
+                    if upload_file.detected_format and upload_file.detected_format != upload_file.confirmed_format:
+                        hint = f" It looks like '{upload_file.detected_format}'."
+                    message = (
+                        f"None of the first {processed:,} lines match the '{upload_file.confirmed_format}' "
+                        f"format.{hint} Remove this file and upload it again with the right format."
+                    )
+                    job.status = "failed"
+                    job.error_message = message
+                    job.processed_lines = processed
+                    job.rejected_rows = rejected
+                    job.sample_errors = sample_errors
+                    job.finished_at = datetime.now(UTC).isoformat()
+                    upload_file.status = "failed"
+                    db.commit()
+                    return {"status": "failed", "reason": message}
 
                 if len(batch) >= chunk_size:
                     failed = _flush_batch(db, batch, sample_errors)

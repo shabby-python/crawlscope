@@ -61,6 +61,33 @@ function FileRow({ file, projectId }: { file: UploadFileSummary; projectId: stri
     onSuccess: () => queryClient.invalidateQueries({ queryKey: ["progress", file.id] }),
   });
 
+  const remove = useMutation({
+    mutationFn: async () => {
+      // Use the parsing job's status: a file can also be "waiting" for its
+      // format to be confirmed, in which case there's no job to cancel.
+      const status = progress?.status;
+      if (status === "processing" || status === "waiting") {
+        // A file can't be removed mid-parse: stop it first, then wait for the
+        // worker to acknowledge (it checks every few thousand lines).
+        await apiFetch(`/upload-files/${file.id}/cancel`, { method: "POST" });
+        for (let i = 0; i < 60; i++) {
+          await new Promise((r) => setTimeout(r, 2000));
+          const p = await apiFetch<ParsingJobProgress>(`/upload-files/${file.id}/progress`);
+          if (p.status !== "processing" && p.status !== "waiting") break;
+        }
+      }
+      await apiFetch(`/upload-files/${file.id}`, { method: "DELETE" });
+    },
+    onSuccess: () => {
+      queryClient.removeQueries({ queryKey: ["progress", file.id] });
+      queryClient.invalidateQueries({ queryKey: ["upload-files", projectId] });
+    },
+  });
+
+  function onRemove() {
+    if (window.confirm(`Remove "${file.original_filename}" and all log data parsed from it?`)) remove.mutate();
+  }
+
   const pct =
     progress && progress.total_lines > 0
       ? Math.min(100, Math.round((progress.processed_lines / progress.total_lines) * 100))
@@ -76,8 +103,18 @@ function FileRow({ file, projectId }: { file: UploadFileSummary; projectId: stri
               {formatBytes(file.size_bytes)} · sha256:{file.sha256_checksum.slice(0, 12)}…
             </p>
           </div>
-          <StatusBadge status={progress?.status ?? file.status} />
+          <div className="flex items-center gap-2">
+            <StatusBadge status={progress?.status ?? file.status} />
+            <Button size="sm" variant="outline" onClick={onRemove} disabled={remove.isPending}>
+              {remove.isPending ? "Removing…" : "Remove"}
+            </Button>
+          </div>
         </div>
+        {remove.isError && (
+          <p role="alert" className="text-xs text-destructive">
+            Could not remove this file. Please try again.
+          </p>
+        )}
 
         {file.status === "uploaded" && (
           <div className="flex items-center gap-2 pt-1">

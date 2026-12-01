@@ -4,11 +4,12 @@ from pathlib import Path
 
 from fastapi import APIRouter, BackgroundTasks, File
 from fastapi import UploadFile as FastAPIUploadFile
-from sqlalchemy import select
+from sqlalchemy import delete, select
 
 from app.config import get_settings
 from app.deps import CurrentUser, DbSession, require_project_access
 from app.exceptions import AppError, NotFoundError
+from app.models.events import LogEvent
 from app.models.uploads import CustomLogMapping, ParsingJob, Upload, UploadFile
 from app.schemas.uploads import (
     ConfirmFormatRequest,
@@ -247,6 +248,51 @@ def cancel_parsing(upload_file_id: uuid.UUID, user: CurrentUser, db: DbSession) 
     job.cancel_requested = True
     db.commit()
     return {"status": "cancel_requested"}
+
+
+def _refresh_project_after_delete(project_id: str) -> None:
+    from app.database import SessionLocal
+    from app.services.sitemap_service import refresh_crawl_stats
+    from app.workers.tasks_issues import detect_issues_for_project
+
+    with SessionLocal() as db:
+        refresh_crawl_stats(db, uuid.UUID(project_id))
+    detect_issues_for_project(project_id)
+
+
+@router.delete("/upload-files/{upload_file_id}", status_code=204)
+def delete_upload_file(
+    upload_file_id: uuid.UUID, user: CurrentUser, db: DbSession, background_tasks: BackgroundTasks
+) -> None:
+    """Removes an uploaded file, its parsing job and every log event parsed
+    from it, so the same file can be uploaded again."""
+    uf = db.get(UploadFile, upload_file_id)
+    if uf is None:
+        raise NotFoundError("UploadFile")
+    require_project_access(db, user, uf.project_id)
+    job = db.execute(select(ParsingJob).where(ParsingJob.upload_file_id == uf.id)).scalar_one_or_none()
+    if job is not None and job.status in ("waiting", "processing"):
+        raise AppError("FILE_IN_PROGRESS", "Cancel processing before removing this file.", 409)
+
+    # Events parsed before migration 0002 have no upload_file_id; they can be
+    # attributed to this file only when it is the sole file in its batch.
+    siblings = db.execute(
+        select(UploadFile.id).where(UploadFile.upload_id == uf.upload_id, UploadFile.id != uf.id)
+    ).first()
+    if siblings is None:
+        db.execute(
+            delete(LogEvent).where(LogEvent.upload_id == uf.upload_id, LogEvent.upload_file_id.is_(None))
+        )
+
+    storage_key, project_id = uf.storage_key, str(uf.project_id)
+    db.delete(uf)  # cascades to its ParsingJob and its LogEvents
+    db.commit()
+
+    try:
+        get_storage().delete(storage_key)
+    except Exception:  # noqa: BLE001 - file may already be gone (e.g. ephemeral disk wiped)
+        pass
+    background_tasks.add_task(_refresh_project_after_delete, project_id)
 
 
 @router.post("/projects/{project_id}/custom-mappings", response_model=CustomLogMappingOut, status_code=201)

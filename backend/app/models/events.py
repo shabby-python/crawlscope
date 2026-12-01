@@ -27,6 +27,10 @@ class LogEvent(Base, UUIDPKMixin):
     upload_id: Mapped[uuid.UUID] = mapped_column(
         UUID(as_uuid=True), ForeignKey("uploads.id", ondelete="CASCADE"), index=True
     )
+    # Nullable: rows parsed before migration 0002 only know their upload batch.
+    upload_file_id: Mapped[uuid.UUID | None] = mapped_column(
+        UUID(as_uuid=True), ForeignKey("upload_files.id", ondelete="CASCADE"), index=True, nullable=True
+    )
 
     timestamp_utc: Mapped[datetime] = mapped_column(DateTime(timezone=True), index=True)
     timestamp_original: Mapped[str | None] = mapped_column(String(64))
